@@ -24,6 +24,7 @@ spotbugs {
     ignoreFailures = true
     effort = com.github.spotbugs.snom.Effort.valueOf("MAX")
     reportLevel = com.github.spotbugs.snom.Confidence.valueOf("LOW")
+    excludeFilter = file("spotbugs-filters.xml")
 }
 
 tasks.withType(com.github.spotbugs.snom.SpotBugsTask).configureEach {

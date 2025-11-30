@@ -1,0 +1,9 @@
+<FindBugsFilter>
+    <Match>
+      <or>
+        <Bug pattern="THROWS_METHOD_THROWS_RUNTIMEEXCEPTION" />
+        <Bug pattern="THROWS_METHOD_THROWS_CLAUSE_BASIC_EXCEPTION" />
+      </or>
+    </Match>
+</FindBugsFilter>
+
