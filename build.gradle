@@ -1,0 +1,27 @@
+// -*- java -*-
+
+plugins {
+    id "java-library"
+    id "com.github.spotbugs" version "5.0.5"
+}
+
+repositories {
+    mavenCentral()
+}
+
+ext {
+    spotbugs_version = "4.6.0"
+}
+
+dependencies {
+  implementation(group: "com.github.spotbugs", name: "spotbugs-annotations", version: project.spotbugs_version)
+}
+
+spotbugs {
+    toolVersion = project.spotbugs_version
+    
+    // allow the build to continue, catch this in CI as warnings
+    ignoreFailures = true
+    effort = "max"
+    reportLevel = "low"
+}
